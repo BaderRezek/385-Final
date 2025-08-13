@@ -1,0 +1,16 @@
+---
+:id: 331475825
+:submitters:
+- :name: Zaina Khalil
+  :email: zkhal4@uic.edu
+- :name: Fatima Mora Garcia
+  :email: fmora22@uic.edu
+- :name: Bader Rezek
+  :email: breze2@uic.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2025-05-06 04:22:18.836093000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2025-05-05 21:22:18.836093000 Z
+:status: processed
+:score: 92.5
